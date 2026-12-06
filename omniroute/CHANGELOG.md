@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.8.55 — 2026-12-06
+
+- Mise à niveau vers OmniRoute upstream 3.8.55 (`3.8.55-web`, arm64).
+- Adaptation du `Dockerfile` de l’add-on à la nouvelle base Wolfi d’OmniRoute (`apk add` au lieu de `apt-get`, avec `bash`, `jq`, `openssl` et `gosu`).
+- Retrait du tag `stage: experimental` de la configuration de l’add-on.
+
 ## 3.8.54 — 2026-11-17
 
 - Mise à niveau vers OmniRoute upstream 3.8.54 (`3.8.54-web`, arm64).

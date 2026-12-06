@@ -1,6 +1,6 @@
 # Pin to an exact upstream image. Renovate watches this declaration.
 # renovate: datasource=docker depName=diegosouzapw/omniroute
-ARG OMNIROUTE_VERSION="3.8.54-web"
+ARG OMNIROUTE_VERSION="3.8.55-web"
 FROM diegosouzapw/omniroute:${OMNIROUTE_VERSION}
 
 ARG BUILD_VERSION
@@ -12,9 +12,7 @@ LABEL \
 # The upstream image runs as non-root. Root is needed only to make Home
 # Assistant's persistent /data volume writable before OmniRoute starts.
 USER root
-RUN apt-get update \
-  && apt-get install -y --no-install-recommends jq openssl gosu \
-  && rm -rf /var/lib/apt/lists/*
+RUN apk add --no-cache bash jq openssl gosu
 
 COPY rootfs/ /
 RUN chmod 0755 /usr/local/bin/ha-omniroute-entrypoint

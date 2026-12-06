@@ -1,5 +1,5 @@
 name: OmniRoute
-version: "3.8.54"
+version: "3.8.55"
 slug: omniroute
 description: >-
   AI coding proxy — OpenAI-compatible API, dashboard, and web providers.
@@ -19,7 +19,6 @@ ports_description:
 webui: "http://[HOST]:[PORT:20128]"
 watchdog: "http://[HOST]:[PORT:20128]/healthz"
 backup: cold
-stage: experimental
 options:
   initial_password: ""
   public_url: "http://192.168.1.10:20128"
