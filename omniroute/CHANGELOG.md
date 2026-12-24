@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.8.56 — 2026-12-24
+
+- Mise à niveau vers OmniRoute upstream 3.8.56 (`3.8.56-web`, arm64). Voir les [notes de mise à jour](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56#before-you-upgrade).
+
 ## 3.8.55 — 2026-12-06
 
 - Mise à niveau vers OmniRoute upstream 3.8.55 (`3.8.55-web`, arm64).
